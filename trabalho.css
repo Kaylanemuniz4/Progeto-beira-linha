@@ -1,0 +1,36 @@
+#logo {
+
+    width: 200px;
+    height: 200px;
+
+}
+
+#imagem-principal{
+    width: 400px;
+    height: 5cqw;
+    margin: 40px;
+
+}
+
+
+.container-descricao {
+
+display: flex;
+justify-content: space-between;
+
+
+ }
+
+.div-descricao  {
+
+
+margin: 80px;
+
+}
+
+section {
+    
+    justify-content
+display:flex;
+}
+
