@@ -1,14 +1,14 @@
 #logo {
 
-    width: 200px;
-    height: 200px;
+    width: 130px;
+    height: 130px;
 
 }
 
 #imagem-principal{
-    width: 400px;
-    height: 5cqw;
-    margin: 40px;
+    width: 300px;
+    height: px;
+    margin: 10px;
 
 }
 
@@ -24,13 +24,39 @@ justify-content: space-between;
 .div-descricao  {
 
 
-margin: 80px;
+margin:100px;
 
 }
 
 section {
     
-    justify-content
-display:flex;
+    
 }
+.div-header{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+}
+.div-header{
+justify-content: center;
+}
+   
+.categorias button{
+    width: 130px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 15px;
+  } 
 
+.container-descricao button{
+    
+    width: 145px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 15px;
+
+}
+.div-descricao {
+font-size: 20px;
+
+}
